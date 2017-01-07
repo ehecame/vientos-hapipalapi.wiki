@@ -1,1 +1,1 @@
-- [Collaborations](https://github.com/ehecame/vientos-hapipalapi/wiki/Collaboration-(Model))
+- [Collaborations](https://github.com/ehecame/vientos-hapipalapi/wiki/Collaboration)
